@@ -6,6 +6,9 @@ I work with Python, SQL, scikit-learn, TensorFlow/Keras, Docker and AWS.
 
 ## Projects
 
+**[SQL double-count checker](https://github.com/aarjunvarma/sql-fanout-check)**\
+Finds totals that a SQL join has counted twice, by measuring the rows themselves. Python, SQLite and PostgreSQL, with tests and CI. [Live app](https://sql-fanout-check.streamlit.app).
+
 **[French electricity demand forecast](https://github.com/aarjunvarma/french-electricity-demand-forecast)**\
 Forecasts the next 24 hours of national demand. PostgreSQL, scikit-learn, Streamlit, Docker and automated tests. Average error on 2026 data: 2.73%, against 6.41% for repeating the previous week and 2.59% for the grid operator's own forecast. [Live app](https://french-demand-forecast.streamlit.app).
 
