@@ -12,6 +12,12 @@ Forecasts the next 24 hours of national demand. PostgreSQL, scikit-learn, Stream
 **[Mental illness prediction](https://github.com/aarjunvarma/Machine-Learning-Group-Project)**\
 Group project on about 196,000 survey records, with a Streamlit app. Retrained without the diagnosis columns that leaked the answer: test ROC-AUC went from 0.987 to 0.851, and the model is weak on the rare class.
 
+**[Music genre classifier](https://github.com/aarjunvarma/music-genre-classifier)**\
+Sorts 30-second clips into 10 genres (GTZAN) with an SVM and a random forest, with tests and CI. SVM accuracy: 73.5% on a random split, 42.4% on a filtered split that reduces duplicate recordings.
+
+**[Electric vehicle route planning](https://github.com/aarjunvarma/EV-OPTIMIZATION)**\
+B.Tech final-year project. Plans routes with charging stops using Monte Carlo Tree Search, and predicts range with regression models.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/arjunchintham7252/)
